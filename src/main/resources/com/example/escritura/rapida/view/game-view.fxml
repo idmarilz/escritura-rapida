@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #4D4DFF;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.escritura.rapida.controller.GameController">
+    <children>
+
+        <Label fx:id="labelPalabra" alignment="CENTER" layoutX="100.0" layoutY="140.0" prefWidth="400.0" text="Cargando..." textFill="WHITE" style="-fx-font-weight: bold; -fx-font-size: 24px;" />
+        <TextField fx:id="campoEscritura" layoutX="216.0" layoutY="187.0" onAction="#verificarPalabra" prefHeight="25.0" prefWidth="168.0" />
+        <Button layoutX="265.0" layoutY="226.0" onAction="#verificarPalabra" text="Confirmar" />
+        <Label fx:id="labelMensaje" alignment="CENTER" layoutX="100.0" layoutY="260.0" prefWidth="400.0" text="" textFill="WHITE" style="-fx-font-size: 16px;" />
+        <Label fx:id="labelNivel" layoutX="20.0" layoutY="20.0" text="Nivel: 1" textFill="WHITE" style="-fx-font-style: italic; -fx-font-size: 14px;" />
+        <Label fx:id="labelTiempo" layoutX="480.0" layoutY="20.0" text="Tiempo: 20" textFill="WHITE" style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+
+
+        <VBox fx:id="panelFinal"
+              alignment="CENTER"
+              layoutX="150.0"
+              layoutY="100.0"
+              prefHeight="200.0"
+              prefWidth="300.0"
+              spacing="20.0"
+              style="-fx-background-color: rgba(0,0,0,0.9); -fx-background-radius: 20; -fx-border-color: white; -fx-border-radius: 20;"
+              visible="true">
+            <children>
+                <Label fx:id="tituloMenu" text="MENÚ PRINCIPAL" textFill="WHITE" style="-fx-font-weight: bold; -fx-font-size: 20px;" />
+                <Label fx:id="labelResumenFinal" text="¿Listo para empezar?" textFill="WHITE" />
+
+
+                <Button onAction="#reiniciarJuego" text="Empezar Juego" prefWidth="180.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" />
+
+                <Button onAction="#salirJuego" text="Salir" prefWidth="180.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
